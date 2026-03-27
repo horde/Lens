@@ -54,6 +54,7 @@ class Horde_Lens_Iterator implements OuterIterator
     /**
      * Rewind the inner iterator.
      */
+    #[\ReturnTypeWillChange]
     public function rewind()
     {
         $this->_i->rewind();
@@ -64,6 +65,7 @@ class Horde_Lens_Iterator implements OuterIterator
      *
      * @return void
      */
+    #[\ReturnTypeWillChange]
     public function next()
     {
         $this->_i->next();
@@ -72,6 +74,7 @@ class Horde_Lens_Iterator implements OuterIterator
     /**
      * @return Whether more elements are available.
      */
+    #[\ReturnTypeWillChange]
     public function valid()
     {
         return $this->_i->valid();
@@ -80,6 +83,7 @@ class Horde_Lens_Iterator implements OuterIterator
     /**
      * @return The current key.
      */
+    #[\ReturnTypeWillChange]
     public function key()
     {
         return $this->_i->key();
@@ -88,6 +92,7 @@ class Horde_Lens_Iterator implements OuterIterator
     /**
      * @return The current value.
      */
+    #[\ReturnTypeWillChange]
     public function current()
     {
         return $this->_d->decorate($this->_i->current());
@@ -96,6 +101,7 @@ class Horde_Lens_Iterator implements OuterIterator
     /**
      * @return Iterator The inner iterator.
      */
+    #[\ReturnTypeWillChange]
     public function getInnerIterator()
     {
         return $this->_i;
