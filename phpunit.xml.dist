@@ -12,13 +12,18 @@
          failOnWarning="true"
          beStrictAboutOutputDuringTests="true">
     <testsuites>
-        <testsuite name="unit">
+        <testsuite name="legacy">
             <directory>test/unit</directory>
+            <exclude>test/unit/Psr4</exclude>
+        </testsuite>
+        <testsuite name="psr4">
+            <directory>test/unit/Psr4</directory>
         </testsuite>
     </testsuites>
     <source>
         <include>
             <directory>lib</directory>
+            <directory>src</directory>
         </include>
     </source>
 </phpunit>

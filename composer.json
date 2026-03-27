@@ -21,6 +21,9 @@
     "autoload": {
         "psr-0": {
             "Horde_Lens": "lib/"
+        },
+        "psr-4": {
+            "Horde\\Lens\\": "src/"
         }
     },
     "autoload-dev": {
