@@ -1,4 +1,5 @@
 <?php
+
 /**
  * This set of classes implements a Flyweight pattern
  * (http://en.wikipedia.org/wiki/Flyweight_pattern). Refactor/rename
@@ -9,8 +10,8 @@
 
 /**
  */
-class Horde_Lens_Iterator implements OuterIterator {
-
+class Horde_Lens_Iterator implements OuterIterator
+{
     /**
      * The Iterator to decorate.
      * @var Iterator
@@ -53,7 +54,7 @@ class Horde_Lens_Iterator implements OuterIterator {
     /**
      * Rewind the inner iterator.
      */
-    function rewind()
+    public function rewind()
     {
         $this->_i->rewind();
     }
@@ -63,7 +64,7 @@ class Horde_Lens_Iterator implements OuterIterator {
      *
      * @return void
      */
-    function next()
+    public function next()
     {
         $this->_i->next();
     }
@@ -71,7 +72,7 @@ class Horde_Lens_Iterator implements OuterIterator {
     /**
      * @return Whether more elements are available.
      */
-    function valid()
+    public function valid()
     {
         return $this->_i->valid();
     }
@@ -79,7 +80,7 @@ class Horde_Lens_Iterator implements OuterIterator {
     /**
      * @return The current key.
      */
-    function key()
+    public function key()
     {
         return $this->_i->key();
     }
@@ -87,7 +88,7 @@ class Horde_Lens_Iterator implements OuterIterator {
     /**
      * @return The current value.
      */
-    function current()
+    public function current()
     {
         return $this->_d->decorate($this->_i->current());
     }
@@ -95,7 +96,7 @@ class Horde_Lens_Iterator implements OuterIterator {
     /**
      * @return Iterator The inner iterator.
      */
-    function getInnerIterator()
+    public function getInnerIterator()
     {
         return $this->_i;
     }
@@ -106,9 +107,9 @@ class Horde_Lens_Iterator implements OuterIterator {
      * @param func    Name of method to invoke.
      * @param params  Array of parameters to pass to method.
      */
-    function __call($func, $params)
+    public function __call($func, $params)
     {
-        return call_user_func_array(array($this->_i, $func), $params);
+        return call_user_func_array([$this->_i, $func], $params);
     }
 
 }

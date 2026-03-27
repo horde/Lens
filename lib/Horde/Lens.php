@@ -1,4 +1,5 @@
 <?php
+
 /**
  * This set of classes implements a Flyweight pattern
  * (http://en.wikipedia.org/wiki/Flyweight_pattern). Refactor/rename
@@ -10,8 +11,8 @@
 /**
  * @package Lens
  */
-class Horde_Lens implements Horde_Lens_Interface {
-
+class Horde_Lens implements Horde_Lens_Interface
+{
     /**
      */
     protected $_target;
@@ -43,7 +44,7 @@ class Horde_Lens implements Horde_Lens_Interface {
      */
     public function __call($func, $params)
     {
-        return call_user_func_array(array($this->_target, $func), $params);
+        return call_user_func_array([$this->_target, $func], $params);
     }
 
 }

@@ -1,4 +1,5 @@
 <?php
+
 /**
  * This set of classes implements a Flyweight pattern
  * (http://en.wikipedia.org/wiki/Flyweight_pattern). Refactor/rename
@@ -10,8 +11,8 @@
 /**
  * @package Lens
  */
-interface Horde_Lens_Interface {
-
+interface Horde_Lens_Interface
+{
     /**
      * Set the current object to view with the Lens.
      */
