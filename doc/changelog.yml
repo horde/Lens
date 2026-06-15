@@ -1,4 +1,35 @@
 ---
+1.0.0:
+  api: 1.0.0
+  state:
+    release: stable
+    api: stable
+  date: 2026-06-15
+  license:
+    identifier: LGPL-2.1
+    uri: https://spdx.org/licenses/LGPL-2.1.html
+  notes: |-
+    chore: Reach phpstan level 5
+    style: php-cs-fixer
+    chore: Update workflow dependency
+1.0.0-beta1:
+  api: 1.0.0-beta1
+  state:
+    release: beta
+    api: beta
+  date: 2026-03-27
+  license:
+    identifier: LGPL-2.1
+    uri: https://spdx.org/licenses/LGPL-2.1.html
+  notes: |-
+    docs: Add upgrading instructions
+    feat: Implement a PSR-4 / PER-1 version of the lens and port tests.
+    test: Implement minimal unit test suite
+    fix: Apply returntypewillchange annotation for BC compatible signature handling
+    chore(gitignore): add missing entries
+    style: Apply PER-1 style
+    Add CI job for satis repo update
+    Development mode for Lens-1.0.0alpha3
 1.0.0alpha2:
   api: 1.0.0
   state:
@@ -20,21 +51,3 @@
     uri: http://www.horde.org/licenses/lgpl21
   notes: |
     [rla] Package for H6 / composer installer. This libary was designed for Horde 4.
-1.0.0-beta1:
-  api: 1.0.0-beta1
-  state:
-    release: beta
-    api: beta
-  date: 2026-03-27
-  license:
-    identifier: LGPL-2.1
-    uri: https://spdx.org/licenses/LGPL-2.1.html
-  notes: |-
-    docs: Add upgrading instructions
-    feat: Implement a PSR-4 / PER-1 version of the lens and port tests.
-    test: Implement minimal unit test suite
-    fix: Apply returntypewillchange annotation for BC compatible signature handling
-    chore(gitignore): add missing entries
-    style: Apply PER-1 style
-    Add CI job for satis repo update
-    Development mode for Lens-1.0.0alpha3
