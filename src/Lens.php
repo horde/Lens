@@ -35,7 +35,7 @@ class Lens implements LensInterface
     /**
      * The currently decorated target object.
      */
-    private object|null $target = null;
+    private ?object $target = null;
 
     /**
      * Set the target object to decorate.

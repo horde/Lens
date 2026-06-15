@@ -48,7 +48,7 @@ class LensIterator implements OuterIterator
      */
     public function __construct(
         private Iterator $iterator,
-        LensInterface|null $lens = null,
+        ?LensInterface $lens = null,
     ) {
         if ($lens !== null) {
             $this->setLens($lens);
