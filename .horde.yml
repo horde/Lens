@@ -28,3 +28,8 @@ dependencies:
   required:
     php: ^8
 vendor: horde
+keywords: []
+
+quality:
+  phpstan:
+    level: 5
